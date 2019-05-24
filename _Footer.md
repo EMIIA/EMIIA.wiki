@@ -1,4 +1,4 @@
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html >
   <head>
     <meta charset="UTF-8">
@@ -115,5 +115,3 @@
 <span style="font-family: Arial; font-size: x-small;">© 2019 ЭМИИА<a href="https://www.emiia.ru/p/confidentiality.html"><span style="color: black;"></span></a></span></div>
 
 <br/>
-
-`
